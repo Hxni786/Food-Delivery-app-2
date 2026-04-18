@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "food-delivery-mobile",
+    "slug": "food-delivery-mobile",
+    "version": "1.0.0",
+    "extra": {
+      "apiBaseUrl": "http://192.168.100.55:5001/api"
+    }
+  }
+}
